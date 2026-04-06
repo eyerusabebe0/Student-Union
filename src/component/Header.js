@@ -50,13 +50,7 @@ const [timeLeft, setTimeLeft] = useState('');
       <nav>
         <Link to='/'>Home</Link>
       
-        <select onChange={handleSelect}>
-      <option value="">Candidate</option>
-      <option value="/candidate1">Candidate1</option>
-      <option value="/candidate2">Candidate2</option>
-      <option value="/candidate3">Candidate3</option>
-      <option value="/candidate4">Candidate4</option>
-    </select>
+      <Link to='/candidates'>Candidates</Link>
           <Link to='/vote'>Vote</Link>
       </nav>
     </header>

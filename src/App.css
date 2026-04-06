@@ -331,6 +331,17 @@ header nav select {
     font-size: 14px;
   }
   
+  .time {
+    font-size: 14px;
+    margin-top: 60px;
+    padding: 3px 5px;
+  }
+  
+  footer {
+    padding: 15px;
+    font-size: 14px;
+  }
+  
   .vote main, .result main {
     grid-template-columns: 1fr;
     row-gap: 60px;
@@ -399,6 +410,34 @@ header nav select {
     width: 300px;
   }
   
+  .more-card {
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+  
+  .candidates-card {
+    padding: 20px;
+    width: 280px;
+  }
+  
+  .candidates-title {
+    font-size: 18px;
+  }
+  
+  .candidate-card img {
+    width: 180px;
+    height: 180px;
+  }
+  
+  .candidate-card button {
+    font-size: 16px;
+    padding: 8px 14px;
+  }
+  
+  .candidate-card span {
+    font-size: 18px;
+  }
+  
   .home .bdu {
     width: 95%;
   }
@@ -419,6 +458,18 @@ header nav select {
   
   header h1 {
     font-size: 13px;
+  }
+  
+  .time {
+    font-size: 12px;
+    margin-top: 40px;
+    right: 5px;
+    padding: 2px 3px;
+  }
+  
+  footer {
+    padding: 10px;
+    font-size: 12px;
   }
   
   .home main h1, .vote h1, .result h1 {
@@ -469,14 +520,195 @@ header nav select {
     width: 250px;
   }
   
-  .home .more .link img {
-    width: 80px;
-    height: 80px;
+  .more-card {
+    font-size: 10px;
+    padding: 8px 10px;
   }
   
-  .home .more .link p {
-    font-size: 14px;
+  .candidates-card {
+    padding: 15px;
+    width: 90%;
   }
+  
+  .candidates-title {
+    font-size: 16px;
+  }
+  
+  .candidate-card img {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .candidate-card button {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+  
+  .candidate-card span {
+    font-size: 16px;
+  }
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #f5f5f5;
+  color: #333;
+  font-size: 16px;
+}
+
+.time {
+  color: red;
+  margin-top: 80px;
+  text-align: right;
+  position: fixed;
+  top: 0;
+  right: 0;
+  font-size: 20px;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 5px 10px;
+  border-radius: 5px;
+  z-index: 999;
+}
+
+.more-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #1f2937;
+}
+
+.more-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Simple link buttons */
+.more-card {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1f2937;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid #d1d5db;
+  transition: all 0.2s ease;
+}
+.candidate-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.candidate-card:hover {
+  transform: translateY(-5px);
+}
+
+.candidate-card img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.candidate-card button {
+  margin-top: 10px;
+  background-color: rgb(120, 209, 238);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.candidate-card span {
+  margin-left: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+/* Wrapper for dropdown */
+.select-wrapper {
+  position: relative;
+  width: 80%;
+  margin-bottom: 20px;
+}
+
+/* Custom select */
+.custom-select {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+  background-color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  appearance: none; /* removes default arrow */
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.custom-select:hover {
+  border-color: rgb(120, 209, 238);
+}
+
+/* Focus effect */
+.custom-select:focus {
+  outline: none;
+  border-color: rgb(120, 209, 238);
+  box-shadow: 0 0 0 3px rgba(120, 209, 238, 0.3);
+}
+
+/* Custom dropdown arrow */
+.select-wrapper::after {
+  content: "▼";
+  font-size: 12px;
+  color: #555;
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* Label styling */
+.vote form label {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* Improve submit button */
+.vote form input[type="submit"] {
+  width: 40%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(120, 209, 238);
+  color: black;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.vote form input[type="submit"]:hover {
+  background-color: black;
+  color: white;
+}
+
+/* Hover effect */
+.more-card:hover {
+  background-color: rgb(120, 209, 238);
+  color: #000;
+  border-color: rgb(120, 209, 238);
+  transform: translateY(-2px);
 }
 
 @media screen and (min-width: 1440px) {
@@ -495,4 +727,74 @@ header nav select {
   }
 
   .header h2{font-size: 10px;}
+}
+
+/* Page background */
+.candidates-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Card container */
+.candidates-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  width: 320px;
+  max-width: 90%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* Title */
+.candidates-title {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Select box */
+.candidates-select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+  background: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover + focus effect */
+.candidates-select:hover {
+  border-color: rgb(120, 209, 238);
+}
+
+.candidates-select:focus {
+  outline: none;
+  border-color: rgb(120, 209, 238);
+  box-shadow: 0 0 0 3px rgba(120, 209, 238, 0.3);
+}
+
+/* Selected text */
+.selected-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.selected-text span {
+  color: rgb(120, 209, 238);
+  font-weight: 600;
+}
+
+/* Optional: style optgroup label (limited support) */
+optgroup {
+  font-weight: bold;
+  color: #444;
 }

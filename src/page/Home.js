@@ -8,7 +8,7 @@ function Home() {
       <main>
       
       <h1>Bahir Dar University</h1>
-       <img src='https://eduabcm.managewe.com/eduabcmweb/images/course/lg21.jpg' className='bdu' alt='BDU'/>
+       <img src="https://i.pinimg.com/736x/98/72/36/9872362dd2fdf78fab5920113f252ccb.jpg" className='bdu' alt='BDU'/>
        <p className='caption'>Bahir Dar University Status Of Wisdom</p>
       
     <p>
@@ -48,45 +48,29 @@ function Home() {
     <hr/>
  </main>
 
- <div className='more'>
-  <h3>Other BDU-Related Official Pages</h3>
+<div className="more-section">
+  <h2 className="more-title">Other BDU-Related Official Pages</h2>
 
-  <div className='link'>
+  <div className="more-grid">
 
-    <div className='link1'>
- <a href='https://studentportal.bdu.edu.et/Account/Login'>
-      <img src='https://www.alluniversity.info/img/uni/0/logo-6286.png ' alt='bdu logo'/> 
-      <br/>
-     <p> BDU Online Application Portal</p>
-      </a>
-      <br/>
-      </div>
+    <a href="https://studentportal.bdu.edu.et/Account/Login" target="_blank" rel="noreferrer" className="more-card">
+      Online Application Portal
+    </a>
 
-       <div className='link2'>
- <a href='https://lms.bdu.edu.et/?utm_source=chatgpt.com'>
-      <img src='https://www.alluniversity.info/img/uni/0/logo-6286.png'alt='bdu logo'/>
-      <p>BDU Learning Management System</p>
-        <br/>
- </a>
- </div>
+    <a href="https://lms.bdu.edu.et/" target="_blank" rel="noreferrer" className="more-card">
+      Learning Management System
+    </a>
 
-  <div className='link3'>
- <a href='https://www.bdu.edu.et/bit/?utm_source=chatgpt.com'>
-      <img src='https://www.alluniversity.info/img/uni/0/logo-6286.png' alt='bdu logo'/> 
-      <br/>
-      <p>Bahir Dar Institute of Technology </p>
- </a>
+    <a href="https://www.bdu.edu.et/bit/" target="_blank" rel="noreferrer" className="more-card">
+      Institute of Technology
+    </a>
+
+    <a href="https://eitex.bdu.edu.et/" target="_blank" rel="noreferrer" className="more-card">
+      EITEX
+    </a>
+
+  </div>
 </div>
-
-<div className='link4'>
- <a href='https://eitex.bdu.edu.et/'>
-      <img src='https://www.alluniversity.info/img/uni/0/logo-6286.png' alt='bdu logo'/> 
-      <br/>
-     <p> BDU EITEX Ethiopian Institute of Textile </p>
-      </a>
-      </div>
-      </div>
- </div>
     </div>
   );
 }
